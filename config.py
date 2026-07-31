@@ -1,4 +1,4 @@
-from getpass import getpass
+import getpass
 import os
 from dotenv import load_dotenv
 
