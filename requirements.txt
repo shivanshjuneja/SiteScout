@@ -1,0 +1,16 @@
+streamlit>=1.38.0
+requests>=2.32.0
+beautifulsoup4>=4.12.3
+lxml>=5.2.2
+faiss-cpu>=1.8.0
+numpy>=1.26.4
+python-dotenv>=1.0.1
+
+# Default provider (free tier for both chat + embeddings):
+google-genai>=1.0.0
+
+# Only needed if you set LLM_PROVIDER=openai or EMBEDDING_PROVIDER=openai
+# openai>=1.40.0
+
+# Only needed if you set LLM_PROVIDER=anthropic
+# anthropic>=0.34.0
